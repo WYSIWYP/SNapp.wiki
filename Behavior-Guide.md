@@ -1,4 +1,3 @@
-## Behavior Guide
 - Any team member who plans to miss a meeting should notify all other team members as soon as possible so that appropriate arrangements can be made.
 - Team members are expected to attend class on Mondays and Wednesdays and to meet briefly after each class session to briefly discuss project direction.
 - Team members are also expected to regularly attend weekly meetings with the project mentor and, when necessary, with the client.
