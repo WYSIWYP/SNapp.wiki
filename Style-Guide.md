@@ -107,10 +107,10 @@ data: {time: string, type: string}[];
 data:{time:string,type:string}[];
 ```
 
-Notes:
-An empty line should be present at the end of all .ts and .tsx files
-All statements should be terminated with a semicolon when possible
-When using quotes, ' characters should be used for short terms, characters, and string tokens
-When using quotes, " characters should be used for longer strings
-When using quotes, ` characters should be used for complex strings containing variable elements
+## Notes:
+- An empty line should be present at the end of all .ts and .tsx files
+- All statements should be terminated with a semicolon when possible
+- When using quotes, ' characters should be used for short terms, characters, and string tokens
+- When using quotes, " characters should be used for longer strings
+- When using quotes, ` characters should be used for complex strings containing variable elements
 
