@@ -1,6 +1,6 @@
 This document aims to provide an overview of the project's components and instructions relating to the project's maintenance and future development.
 
-## Architecture
+## Architecture and Deployment
 
 This project was developed as a static website with support for Progressive Web App (PWA) features. As a result, the website can be hosted without many special considerations or an advanced backend server. When hosting the project, a web server should be configured to serve the app's static content over https. The server should also be configured to return the site's `index.html` page when a requested static resource is not found (this can be achieved by setting `index.html` as the site's 404 page).
 
@@ -12,25 +12,39 @@ A diagram depicting the project's architecture is included below. This figure si
 
 <img src="http://comp523k.web.unc.edu/files/2019/10/Architecture-Diagram.png" width="350"></img>
 
+## Project Management
+
+All project code is maintained online through the project's [GitHub page](https://github.com/WYSIWYP/SNapp). The client has been given ownership of the GitHub project. The project's deployment is also maintained through this GitHub repository. Project documentation can be found under the project's [README.md file](https://github.com/WYSIWYP/SNapp) and [GitHub wiki](https://github.com/WYSIWYP/SNapp/wiki). Comp 523 assignments completed for the project and other class related materials produced by the SNapp team are available on the group's [WEBDOTUNC WordPress site](http://comp523k.web.unc.edu/). UNC may delete this website in the future and, when this occurs, an archived version of the group website should be available at [web.archive.org/comp523k.web.unc.edu](https://web.archive.org/comp523k.web.unc.edu/).
+
+The project codebase and deployment can be managed online through GitHub. All project code and materials are publicly available and are open source. Project code is currently released under the [MIT Licence](https://github.com/WYSIWYP/SNapp/blob/master/LICENSE.md) and all future developers are free to modify the code without restriction. GitHub currently does not charge for the ownership of a public repository and does not charge for GitHub pages hosting. As a result, the project is currently free for the client and is not expected to incur charges unless GitHub changes their pricing model or the client moves the project to a different hosting provider.
+
+## Progress Summary
+
+The project's need-to-have user stories for this semester are copied below.
+
+> - As a new or returning user, in order to view a MusicXML or SNapp file as WYSIWYP notation, I can upload the file from my local machine to have it converted and displayed within the app.
+> - As a new or returning user, in order to share and print a MusicXML or SNapp file after it is converted to WYSIWYP notation, I can select an option within the app to generate the WYSIWYP output in a printable (PDF) format.
+> - As a returning user, in order to access previously converted music files, I can open a page within the app that contains recent files with the most recently opened files listed first.
+> - As a new or returning user, in order to adjust the preferences used to generate the WYSIWYP output, I can open a settings menu to adjust preferences including spacing, colors, notehead shapes, and other options.
+> - As a new or returning user, in order to transfer my preferences between devices and store separate sets of preferences for different types of MusicXML files uploaded, I can export and import preference sets as SNapp settings files.
+> - As a new or returning user, in order to access the app and my recently opened files, I can navigate to the SNapp webpage on my desktop or mobile device and do not need to log in.
+
+All of the need-to-have user stories for this semester have been completed. Users can now access the app, upload MusicXML files, and view or download generated WYSIWYP output. Users can also access recently opened files, adjust WYSIWYP generation settings, and both export and import settings files. The app was also developed to be accessible on mobile and desktop devices without requiring that users log in.
+
+The nice-to-have items outlined for the project at the beginning of the semester are listed below.
+
+> - As a new or returning user, in order to quickly access recently opened files, I can search through the recent files list to find a song.
+> - As a returning user, in order to identify a set of songs as my favorites, I can mark songs as favorites and can quickly access my favorited songs through a favorites page within the app.
+> - As a new or returning user, in order to play songs more accurately, I can choose to listen to the song or activate a metronome with a cursor that progresses through the sheet music as I play.
+> - As an advanced user, in order to add fingerings to a piece or fix issues with imported sheet music, I can access a page which lets me transpose the piece to another key or edit note properties.
+> - As a new or returning user, in order to learn more about a piece of music that was converted, I can access a set of statistics collected from the currently opened piece.
+> - As a new or returning user, in order to transition from using WYSIWYP notation to traditional notation, I can use a slider to replace the WYSIWYP elements with traditional elements through a series of intermediate hybrid notations.
+
+While some progress was made this semester towards the completion of these nice-to-have elements, development efforts were generally focused on improving the capabilities of the WYSIWYP renderer rather than implementing these changes. Some of these items, such as adding a search bar to the list of recent files and adding the ability to favorite songs, would not be difficult to implement in the future and may improve the user experience. This semester, these smaller items were pushed to the bottom of the priority list in favor of adding more advanced WYSIWYP features such as the rendering of a lyrics track, detecting and handling tied notes, supporting multiple staves and various instrument types, and accounting for edge cases in MusicXML such as pick-up notes and trills. Some other nice-to-have items were considered out of scope for this semester, such as adding a mechanism to edit works and adding the ability to transition from WYSIWYP to traditional notation. Consideration was given to these long term objectives, however, and the rednder was developed using a technology that is able to detect interactions with individual WYSIWYP elements and to render the elements necessary for a note editor. Some configuration options were also added to support traditional notation features such as traditional clef symbols and the presence of sharp and flat notes. The work done this semester should serve as a solid foundation for the future implementation of these more advanced nice-to-have items.
+
+## Next Steps
 
 
 
-
-## Deployment
-
-The project is currently deployed using [this site](https://pages.github.com/). The deployment can be updated by modifying the contents of this branch in GitHub. This is where the live app lives. The app is generally available. 
-(the second link needs to be changed to the new site)
-
-## Cost 
-
-## Access
-The client has admin access over the infrastructure. The project can be deployed by running rpm run build from the client directory. All code can be accessed form [GitHub directory](https://github.com/WYSIWYP/SNapp). 
-
-## User stories
-All the need-to-have user stories are complete. 
-The nice to have user story we completed: 
-As an advanced user, in order to add fingerings to a piece or fix issues with imported sheet music, I can access a page which lets me transpose the piece to another key or edit note properties.
-
-## Highest Priority 
 For the project: The project is ready to move on to getting user feedback from music players.
 For the code: 
