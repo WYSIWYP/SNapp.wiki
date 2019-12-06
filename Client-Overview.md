@@ -1,4 +1,4 @@
-This document aims to provide an overview of the project's components and instructions relating to the project's maintenance and future development.
+This document aims to provide an overview of the [SNapp project's](https://github.com/WYSIWYP/SNapp) components and instructions relating to the project's maintenance and future development.
 
 ## Architecture and Deployment
 
