@@ -1,18 +1,20 @@
-# SNapp
-
-This project aims to meet the needs of beginning music students who want to start playing an instrument without first learning to read traditional sheet music. The goal of this project is to make [WYSIWYP notation](http://comp523k.web.unc.edu/project/) freely available and easily accessible to music students.
+This document aims to provide an overview of the project's components and instructions relating to the project's maintenance and future development.
 
 ## Architecture
 
-These instructions will allow you to get a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+This project was developed as a static website with support for Progressive Web App (PWA) features. As a result, the website can be hosted without many special considerations or an advanced backend server. When hosting the project, a web server should be configured to serve the app's static content over https. The server should also be configured to return the site's `index.html` page when a requested static resource is not found (this can be achieved by setting `index.html` as the site's 404 page).
+
+These hosting options have been configured for the project's current deployment at [snapp.wysiwyp.org](https://snapp.wysiwyp.org). This deployment is hosted using GitHub pages, which is a free and highly scalable hosting option. This hosting provider does not offer advanced backend features such as server-side scripting, although SNapp does not rely on these advanced features and hosting through GitHub pages offers additional benefits that make it a desirable option. For example, GitHub pages sites are hosted in the cloud and can scale up to meet high levels of demand. GitHub pages is also completely free, is very low maintenance, and is integrated into GitHub which the team is already using to manage the project's source code.
+
+On GitHub, a `gh-pages` branch was created and populated with the app's static web content. The GitHub project was then configured to host the `gh-pages` branch using GitHub pages. The site's `index.html` file was copied to `404.html` within the branch so that the contents of the index page are served by GitHub pages when a requested page is not recognized. The client also purchased `wysiwyp.org` using Google Domains and registered a CNAME DNS record with Google to link the `snapp.wysiwyp.org` subdomain to GitHub pages at `wysiwyp.github.io`. The project's GitHub pages configuration options were updated to list `wysiwyp.github.io` as the project's custom domain name and to force the use of https when accessing the site's content. More detailed deployment instructions are included in the project's [README.md document](https://github.com/WYSIWYP/SNapp).
+
+A diagram depicting the project's architecture is included below. This figure simply illustrates the client-server model used by the project. A client connects to the project's server at `snapp.wysiwyp.org` and downloads the app's static resources. The app then uses resource on the client's device to provide app functionality such as the ability to upload MusicXML documents for viewing and the ability to view recently opened files on subsequent visits the the app.
 
 <img src="http://comp523k.web.unc.edu/files/2019/10/Architecture-Diagram.png" width="350"></img>
 
-1. GitHub pages(now migrated to another site host by the client). This will be the source to retrieve webpage data and react code. Basically where is the program is stored. 
-Browser storage. 
-2. The browser storage stores recently converted MusicXML files locally in localStorage API. So return users can see their converted files before. 
-3. Local file system.	Users will import the files they want to convert to WYSIWYP notation from their local file system. They can also save their preferences and import their preferences from here. 
-4. React client. The React client will interact with all those three components to display a functional app. 
+
+
+
 
 ## Deployment
 
